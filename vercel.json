@@ -1,0 +1,17 @@
+{
+  "headers": [
+    {
+      "source": "/.well-known/matrix/:name",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    }
+  ]
+}
