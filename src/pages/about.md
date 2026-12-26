@@ -46,6 +46,7 @@ Site Icon: [Yuuri](https://girls-last-tour.fandom.com/wiki/Yuuri)
 - [D797](https://andante-assai.github.io) - my colleague
 - [shiogiri.com](shiogiri.com) - 汐雾の雾星面包房
 - [Mapher](https://mapher.me) - cool name
+- [s3d-i](https://sed-i.org) - my friend
 
 ## License
 MIT
